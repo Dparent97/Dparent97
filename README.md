@@ -1,21 +1,7 @@
-## Chief Engineer → AI/ML Infrastructure
+# Derek Parent
 
-16 years maritime engineering. Building AI tools for industrial environments where software rarely goes.
+Licensed marine chief engineer. I build governed AI agent systems: scoped, signed, time-limited approvals; adversarial review before merge; provenance gates; memory with supersession.
 
-### Production Applications
-Real tools used by real crews on working vessels:
+For the last five months I have run that system daily, from home and from sea. A write-up with the real counts is on its way, and the public code follows it.
 
-- **[maintenance-tracker](https://github.com/derekparent/maintenance-tracker)** - Maintenance tracking system deployed on vessels. Used by engineering crews.
-- **[orb-tool](https://github.com/derekparent/orb-tool)** - Oil Record Book compliance tool. Automates fuel tracking and regulatory reporting.
-
-### Current Projects
-- **[maw-mcp](https://github.com/derekparent/maw-mcp)** - MCP server for coordinating parallel AI agents across development tools
-- **[ar-id](https://github.com/derekparent/ar-id)** - AR system for equipment identification using computer vision
-
-### Tech
-Python · Flask · Swift/SwiftUI · Google Cloud · Railway · MCP Protocol
-
-### Background
-Vessel Chief Engineer, unlimited horsepower. Transitioning to AI infrastructure roles focused on industrial and maritime applications.
-
-📍 NYC metro | Open to Forward Deployed Engineer, MLOps, and AI PM roles
+NYC metro.
